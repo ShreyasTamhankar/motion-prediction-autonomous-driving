@@ -1,5 +1,6 @@
-code/data_preprocessing/dataset/data/
+data_processing/dataset/data/
 venv/
 __pycache__/
 *.pyc
 *.ipynb_checkpoints
+.idea/
